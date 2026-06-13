@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.spec
+.env
+venv/
+.venv/
+
+# Android APK
+kivy_app/bin/
+kivy_app/.buildozer/
+
+# Kivy logs
+.kivy/logs/
+
+# Database (user data)
+*قاعدة_بيانات*.json
+
+# Backup
+*نسخ_احتياطية*/
